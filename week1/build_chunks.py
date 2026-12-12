@@ -6,9 +6,10 @@ from pypdf import PdfReader
 
 PDF_FOLDER = Path("pdfs")
 OUTPUT_FILE = Path("week1/chunks.json")
-CHUNK_SIZE = 400   # words per chunk
-OVERLAP = 50       # shared words
-
+#CHUNK_SIZE = 400   # words per chunk
+#OVERLAP = 50       # shared words
+CHUNK_SIZE = 150   # was 400
+OVERLAP = 30       # was 50
 
 def read_pages(pdf_path):
     """Return a list of page texts for one PDF."""
