@@ -1,0 +1,8 @@
+Deadlock Notes (sample file for testing the upload button)
+ 
+A deadlock happens when a group of processes are all waiting for each other, so none of them can ever continue. For example, process A holds a printer and waits for a scanner, while process B holds the scanner and waits for the printer. Neither will give up what it has, so both wait forever.
+ 
+A deadlock can occur only if four conditions are true at the same time. The first is mutual exclusion: a resource can be used by only one process at a time. The second is hold and wait: a process keeps the resources it already has while it waits for more. The third is no preemption: a resource cannot be taken away from a process by force; the process must release it voluntarily. The fourth is circular wait: there is a cycle of processes, where each one waits for a resource held by the next one in the cycle. If the operating system can break any one of these four conditions, deadlock cannot happen.
+ 
+Deadlock avoidance means the operating system carefully decides whether to grant each resource request. The Banker's algorithm is a well-known avoidance method. It works like a careful bank that never lends out so much money that it cannot satisfy its customers later. Before granting a request, the algorithm pretends to give the resources and checks whether the system would still be in a safe state. A safe state is one where there is some order in which every process can finish, because the resources that remain can always satisfy the next process in the order. If the new state would be unsafe, the request is delayed, and the process must wait until it is safe to grant.
+ 
