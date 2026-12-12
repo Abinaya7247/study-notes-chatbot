@@ -2,8 +2,8 @@
  
 A chatbot that answers questions from my own course notes and **shows exactly where each answer came from** (file name and page). It uses retrieval-augmented generation (RAG): it finds the most relevant pieces of my notes first, then asks Gemini to answer using only those pieces.
  
-**🔴 Live app:** TODO_LIVE_APP_URL
-**🎬 Demo video:** TODO_VIDEO_URL
+**🔴 Live app:** [TODO_LIVE_APP]https://study-notes-chatbot.streamlit.app)
+**🎬 Demo video:** [TODO_VIDEO_URL](https://drive.google.com/file/d/11OPM_ju3yUrX_qXjDHZ7sJ10z3OitF2Q/view?usp=drivesdk)
  
 > If the live app shows a "sleeping" page, click the button to wake it up. Free apps go to sleep after about 12 hours without visitors, and it takes a minute to start.
  
