@@ -2,8 +2,10 @@
  
 A Streamlit chat app on top of my Week 1 to 3 pipeline. It answers questions from my Operating Systems notes, shows the sources under every answer, and lets the user upload their own notes.
  
-**🔴 Live app:** TODO_LIVE_APP_URL
-**🎬 Demo video:** TODO_VIDEO_URL
+**🔴 Live app:** https://study-notes-chatbot.streamlit.app
+
+**🎬 Demo video:** https://drive.google.com/file/d/1TP62G9dNOBk9EDTvGYGjhx5GAiZZFfmW/view?usp=sharing
+
 **📁 Full project README:** [../README.md](../README.md)
  
 ## This week's tasks
